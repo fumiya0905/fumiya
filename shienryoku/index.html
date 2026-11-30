@@ -201,6 +201,8 @@
     transform: rotate(10deg);
   }
   .stamp b { display: block; font-family: var(--display); font-weight: 400; font-size: 16px; }
+  .logo-img { margin-top: 14px; width: min(300px, 78%); }
+  .logo-img img { width: 100%; height: auto; filter: drop-shadow(3px 3px 0 rgba(27,31,36,.35)); }
   .logo-lockup { margin-top: 18px; line-height: 1.2; }
   .logo-lockup small { display: block; font-weight: 900; font-size: 14px; letter-spacing: .12em; }
   .logo-lockup span {
@@ -714,6 +716,7 @@
     transform: rotate(-4deg);
     line-height: 1.2;
   }
+  .final-logo img { width: min(300px, 70vw); height: auto; }
   .final-logo small { display: block; font-weight: 900; font-size: 13px; letter-spacing: .12em; }
   .final-logo span { font-family: var(--display); font-size: clamp(26px, 7vw, 36px); }
   .final-logo em { font-style: normal; color: var(--orange); }
@@ -792,10 +795,7 @@
       <span class="tag-sticker">子どもに関わる、すべての大人へ</span>
       <div class="stamp" aria-hidden="true"><div>保護者<br>支援者<b>OK</b></div></div>
 
-      <p class="logo-lockup">
-        <small>みやもとまことの</small>
-        <span>支援力<em>向上</em>委員会</span>
-      </p>
+      <h2 class="logo-img"><img src="images/logo.png" alt="みやもとまことの支援力向上委員会" width="1000" height="501" /></h2>
 
       <h1>
         <span class="nw"><span class="q">「どうすればいい？」</span>の前に、</span><br>
@@ -831,8 +831,7 @@
     <div class="hero-visual">
       <div class="frame">
         <div class="ph">
-          <img src="images/hero.png" alt="宮本まことのイラスト" onerror="this.remove()" />
-          <span class="ph-label">メインビジュアル<br>images/hero.png</span>
+          <img src="images/miyamoto.jpg" alt="笑顔で立つ宮本まこと" style="object-position:72% 40%" />
         </div>
       </div>
       <p class="frame-caption">答えを覚えるより、<br>問いを持てるように。</p>
@@ -1060,8 +1059,7 @@
         <span>嫌がる＝<br>おしまい、<br>じゃない</span>
       </div>
       <div class="ph prof-fig">
-        <img src="images/miyamoto.png" alt="宮本まこと" onerror="this.remove()" />
-        <span class="ph-label">宮本まこと<br>イラスト<br>images/miyamoto.png</span>
+        <img src="images/miyamoto.jpg" alt="宮本まこと" style="object-position:71.5% 30%" />
       </div>
     </div>
 
@@ -1152,7 +1150,7 @@
 <!-- ============ FINAL CTA ============ -->
 <section class="final bg-pattern" id="join">
   <div class="wrap narrow center">
-    <p class="final-logo rv"><small>みやもとまことの</small><span>支援力<em>向上</em>委員会</span></p>
+    <p class="final-logo rv"><img src="images/logo.png" alt="みやもとまことの支援力向上委員会" width="1000" height="501" /></p>
     <p class="pre rv">ここまで読んで、<br>少しでも引っかかったなら。</p>
     <h2 class="huge rv"><span class="nw">目の前の子どもを、</span><br><span class="nw">自分の頭で見て、</span><br>考える。</h2>
     <p class="body rv">関わり方に迷ったとき、誰かの正解を待つだけじゃなくて、<br class="pc">自分で考えて、試して、修正できるように。<br class="pc">そんな大人を、一人でも増やしたいと思っています。</p>
