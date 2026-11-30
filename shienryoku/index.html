@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>宮本まことの支援力向上委員会｜「なぜだろう？」から考える</title>
+<title>みやもとまことの支援力向上委員会｜「なぜだろう？」から考える</title>
 <meta name="description" content="子どもの行動を、障害名や性格だけで決めつけない。保護者と支援者が、自分の頭で考え続ける力を育てるオンラインの学びの場です。" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -154,6 +154,16 @@
   }
   .ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .ph-label { padding: 8px 12px; border: 2px dashed rgba(255,255,255,.8); border-radius: 8px; line-height: 1.5; }
+
+  .eyebrow-line { display: inline-flex; align-items: center; gap: 10px; font-weight: 900; font-size: 13px; letter-spacing: .08em; margin-bottom: 12px; }
+  .eyebrow-line::before { content: ''; width: 24px; height: 5px; border-radius: 3px; background: currentColor; }
+  .bg-pattern .eyebrow-line { color: #fff; }
+  .bg-dots .eyebrow-line, .bg-cream .eyebrow-line { color: var(--orange-deep); }
+  .btn-sub { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; font-weight: 900; font-size: 15px; border-bottom: 2px solid currentColor; padding-bottom: 2px; }
+  .pills { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .pills a { background: #fff; color: var(--ink); border: var(--line); border-radius: 999px; padding: 3px 14px; font-weight: 900; font-size: 13px; box-shadow: 0 3px 0 var(--ink); }
+  .cta-sub { margin-top: 14px; font-size: 12px; font-weight: 700; }
+  .prof-cta { margin: 28px auto 0; }
 
   /* ---------- HERO ---------- */
   .hero { padding: 40px 0 56px; overflow: hidden; }
@@ -389,8 +399,8 @@
 
   /* ---------- PHILOSOPHY ---------- */
   .philo-body { margin-top: 22px; font-size: 15px; text-align: left; }
-  .cycle { margin-top: 36px; padding: 26px 20px; display: grid; gap: 18px; }
-  .cycle li { list-style: none; display: flex; align-items: center; gap: 14px; }
+  .cycle { margin-top: 36px; padding: 22px 10px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
+  .cycle li { list-style: none; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; }
   .num {
     flex: none;
     width: 48px;
@@ -760,8 +770,7 @@
     .stamp { width: 96px; height: 96px; right: 20px; }
     .item { grid-template-columns: 1fr 1fr; gap: 40px; }
     .item.rev .item-text { order: 2; }
-    .cycle { grid-template-columns: repeat(5, 1fr); gap: 10px; padding: 30px 22px; }
-    .cycle li { flex-direction: column; text-align: center; gap: 10px; }
+    .cycle { gap: 10px; padding: 30px 22px; }
     .bubbles { gap: 30px; }
     .burst { margin-left: -230px; width: 170px; height: 136px; }
     .burst span { font-size: 17px; }
@@ -779,11 +788,11 @@
 <header class="hero bg-pattern" id="top">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <span class="tag-sticker">子どもと関わる、すべての大人へ</span>
+      <span class="tag-sticker">子どもに関わる、すべての大人へ</span>
       <div class="stamp" aria-hidden="true"><div>保護者<br>支援者<b>OK</b></div></div>
 
       <p class="logo-lockup">
-        <small>宮本まことの</small>
+        <small>みやもとまことの</small>
         <span>支援力<em>向上</em>委員会</span>
       </p>
 
@@ -793,24 +802,27 @@
       </h1>
 
       <p class="hero-sub">
-        子どもの行動を、障害名や性格だけで決めつけない。<br class="pc">背景を見て、考えて、関わり方を試して、また見直す。
+        子どもの行動を、障害名や性格だけで決めつけない。<br class="pc">背景を見て、考えて、関わり方を試して、また見直す。<br class="pc">
+        この委員会は、保護者と支援者が<strong class="marker-y" style="color:var(--ink)">自分の頭で考え続ける力</strong>を育てるための学びの場です。
       </p>
 
-      <ul class="meta-list">
-        <li><i>対象</i>保護者・福祉／教育の支援者</li>
-        <li><i>形式</i>オンライン</li>
-      </ul>
+      <nav class="pills" aria-label="対象">
+        <a href="#for">保護者の方へ</a>
+        <a href="#for">福祉・教育の支援者へ</a>
+        <a href="#contents">オンラインで学べる</a>
+      </nav>
 
       <p class="here">ここから！ ↓</p>
-      <a class="btn js-cta" href="#join">
-        参加案内を見る
+      <a class="btn" href="#contents">
+        何が学べるか見る
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
       </a>
-      <p class="btn-note">MOSHの参加案内ページが開きます</p>
+      <a class="btn-sub" href="#join">参加について知る <span aria-hidden="true">→</span></a>
+      <p class="cta-sub">一つの正解を押しつけない。目の前の子どもに合わせて考える。</p>
 
       <ul class="hero-features">
         <li><small>MOVIE</small>テーマ別動画</li>
-        <li><small>STUDY</small>リアルタイム<br>勉強会</li>
+        <li><small>TALK</small>リアルタイム<br>相談会</li>
         <li><small>LIVE</small>限定ライブ<br>音声配信</li>
       </ul>
     </div>
@@ -822,7 +834,7 @@
           <span class="ph-label">メインビジュアル<br>images/hero.png</span>
         </div>
       </div>
-      <p class="frame-caption">答えを覚えるより、<br>問いを持てる大人へ。</p>
+      <p class="frame-caption">答えを覚えるより、<br>問いを持てるように。</p>
     </div>
   </div>
 </header>
@@ -853,14 +865,14 @@
       <div class="card quote-card">
         <p class="eyebrow">大切にしたいこと</p>
         <p class="big">大人が<span class="t-orange">考え方</span>を変えたら、<br>子どもの<span class="t-orange">見え方</span>も<br>変わるかもしれない。</p>
-        <p class="src">宮本まことの言葉より</p>
+        <p class="src">答えを覚えるより、問いを持てるように。</p>
       </div>
 
       <div class="hang">
         <span class="string"></span>
-        <p class="sign sign-1"><small>だから</small>正解を配る場所じゃない</p>
+        <p class="sign sign-1"><small>だから</small>一つの正解を押しつけない</p>
         <span class="string"></span>
-        <p class="sign sign-2">自分の頭で<br>考え続ける大人を増やす</p>
+        <p class="sign sign-2">自分の頭で<br>考え続ける力を育てる</p>
       </div>
     </div>
   </div>
@@ -870,14 +882,15 @@
 <section class="bg-pattern" id="problem">
   <div class="wrap narrow">
     <div class="head-block rv">
-      <h2 class="display-h">こんなこと、<br>ありませんか？</h2>
+      <p class="eyebrow-line">こんなこと、ありませんか？</p>
+      <h2 class="display-h">うまくいかない理由を、<br>ひとりで抱えていませんか。</h2>
       <p class="lead">家庭でも、学校でも、支援の現場でも。<br class="pc">「何が正しいのか分からない」と感じる場面はあるはずです。</p>
     </div>
 
     <div class="checks">
       <div class="card check rv">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6"/></svg>
-        <p>知識を調べても同じことを繰り返す。<strong>どう関わればいいか分からない。</strong></p>
+        <p>何度伝えても同じことを繰り返す。<strong>どう関わればいいか分からない。</strong></p>
       </div>
       <div class="card check rv">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6"/></svg>
@@ -885,7 +898,7 @@
       </div>
       <div class="card check rv">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6"/></svg>
-        <p>必要な配慮と、成長につなげる関わり。<strong>そのバランスに迷っている。</strong></p>
+        <p>必要な配慮と、成長につながる挑戦。<strong>そのバランスに迷っている。</strong></p>
       </div>
       <div class="card check rv">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5 9.5 18 20 6"/></svg>
@@ -901,21 +914,22 @@
 <section class="bg-dots">
   <div class="wrap">
     <div class="head-block rv">
+      <p class="eyebrow-line">この委員会が大切にする考え方</p><br>
       <h2 class="label-h">支援は、「これで正解」で<br>終わるものじゃない。</h2>
     </div>
     <div class="narrow rv">
       <p class="philo-body">
-        目の前の行動だけで判断しない。本人の困り感、環境、経験、生活、これからのことまで考える。うまくいかなかったら、大人の関わり方を見直す。<br>
+        目の前の行動だけで判断しない。本人の気持ち、環境、経験、生活、これからのことまで考える。うまくいかなかったら、大人の関わり方も見直す。<br>
         <strong class="marker">その積み重ねが、本人の生活の選択肢につながっていく</strong>と考えています。
       </p>
     </div>
 
     <ol class="card cycle rv">
-      <li><span class="num">1</span><div><b>観察する</b><span>行動と、その前後を見る</span></div></li>
-      <li><span class="num">2</span><div><b>仮説を立てる</b><span>「なぜだろう？」を言葉にする</span></div></li>
-      <li><span class="num">3</span><div><b>試してみる</b><span>関わり方を一つ変える</span></div></li>
-      <li><span class="num">4</span><div><b>振り返る</b><span>本人の変化を確かめる</span></div></li>
-      <li><span class="num">5</span><div><b>見直す</b><span>次の一手を考え直す</span></div></li>
+      <li><span class="num">1</span><div><b>観察</b></div></li>
+      <li><span class="num">2</span><div><b>仮説</b></div></li>
+      <li><span class="num">3</span><div><b>試行</b></div></li>
+      <li><span class="num">4</span><div><b>確認</b></div></li>
+      <li><span class="num">5</span><div><b>修正</b></div></li>
     </ol>
   </div>
 </section>
@@ -933,13 +947,14 @@
   <div class="wrap">
     <p class="wordmark" aria-hidden="true">LEARN &amp;<br>PRACTICE</p>
     <div class="head-block rv">
+      <p class="eyebrow-line">活動内容</p><br>
       <h2 class="label-h">委員会の中は、こうなってる</h2>
     </div>
 
     <div class="narrow rv">
       <div class="card quote-card">
         <p class="big" style="font-size:clamp(18px,4.8vw,23px)">知識で終わらせず、<br>毎日の関わりに持ち帰る。</p>
-        <p class="src">動画で理解を深め、対話を通して考え、また日常で試してみる。学びと実践を行き来できる場を目指しています。</p>
+        <p class="src">動画で理解を深め、相談を通じて考え、また日常で試してみる。学びと実践を行き来できる場を目指しています。</p>
       </div>
     </div>
 
@@ -947,7 +962,8 @@
       <!-- 01 -->
       <div class="item-text rv" style="margin-top:56px">
         <div class="item-head"><span class="n">01</span><h3>テーマ別の動画</h3></div>
-        <p>子どもの行動の捉え方、家庭での関わり、学校との連携、支援の考え方などを整理。必要なテーマを、自分のペースで学べます。</p>
+        <p>子どもの行動の捉え方、家庭での関わり、学校との連携、支援の考え方などを整理。必要なテーマを自分のペースで学べます。</p>
+        <p class="accent">見方と判断の引き出しを増やす</p>
       </div>
       <table class="topic-table rv" style="margin-top:18px">
         <tr><th>テーマ</th><td>子どもの行動の捉え方</td></tr>
@@ -961,13 +977,13 @@
     <!-- 02 -->
     <div class="item rev">
       <div class="item-text rv">
-        <div class="item-head"><span class="n">02</span><h3>リアルタイム勉強会</h3></div>
-        <p>日常の関わりごとや事例を取り上げ、参加者と一緒に考えます。ひとりで抱えていた「なぜ？」を、みんなの視点で見直す時間です。</p>
-        <p class="accent">正解を聞く場じゃなく、考え方を持ち帰る場。</p>
+        <div class="item-head"><span class="n">02</span><h3>リアルタイム相談会</h3></div>
+        <p>日常の困りごとや支援の迷いを取り上げ、背景から一緒に考えます。現在の計画では、<strong class="marker-y"><span class="nw">月1回</span>・<span class="nw">相談者は抽選で5名</span></strong>です。</p>
+        <p class="accent">一緒に考える機会をつくる</p>
       </div>
       <div class="mock rv" aria-hidden="true">
-        <span class="mock-live">勉強会</span>
-        <p class="mock-title">今日の問い<br>「嫌がる」の手前で、何が起きている？</p>
+        <span class="mock-live">相談会</span>
+        <p class="mock-title">今日の相談<br>「嫌がる」の手前で、何が起きている？</p>
         <div class="mock-faces">
           <i style="background:var(--orange)"></i><i style="background:var(--sky)"></i><i style="background:var(--yellow)"></i><i style="background:#9adf8f"></i>
         </div>
@@ -980,14 +996,14 @@
     <div class="item">
       <div class="item-text rv">
         <div class="item-head"><span class="n">03</span><h3>限定ライブ・音声配信</h3></div>
-        <div class="badges"><span>参加者限定</span><span>ライブ</span><span>音声</span></div>
-        <p>勉強会では扱いきれなかった話題や、日々の支援で考えたいテーマを掘り下げます。</p>
-        <p class="accent">考える時間を、日常につなげていく。</p>
+        <div class="badges"><span>限定</span><span>ライブ</span><span>音声配信</span></div>
+        <p>相談会で扱いきれなかった質問や、日々の支援で考えたいテーマを取り上げます。考える視点を日常につなげていきます。</p>
+        <p class="accent">日常の学びを途切れさせない</p>
       </div>
       <div class="audio rv" aria-hidden="true">
         <div class="audio-row">
           <span class="audio-play"><svg viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg></span>
-          <div><b>音声配信</b><small>宮本まことの支援力向上委員会</small></div>
+          <div><b>音声配信</b><small>みやもとまことの支援力向上委員会</small></div>
         </div>
         <div class="wave">
           <i style="height:30%"></i><i style="height:60%"></i><i style="height:45%"></i><i style="height:80%"></i><i style="height:55%"></i><i style="height:95%"></i><i style="height:40%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:85%"></i><i style="height:35%"></i><i style="height:65%"></i><i style="height:45%"></i><i style="height:75%"></i><i style="height:30%"></i><i style="height:55%"></i><i style="height:40%"></i><i style="height:60%"></i><i style="height:25%"></i><i style="height:45%"></i>
@@ -998,7 +1014,7 @@
     <div class="card tags-box narrow rv">
       <h4>取り扱うテーマの例</h4>
       <div class="tags">
-        <span>子ども理解</span><span>親子コミュニケーション</span><span>学校との連携</span><span>支援の考え方</span><span>実践のヒント</span>
+        <span>子ども理解</span><span>親子コミュニケーション</span><span>学校との連携</span><span>支援の考え方</span><span>実践ノウハウ</span>
       </div>
     </div>
   </div>
@@ -1008,6 +1024,7 @@
 <section class="bg-pattern" id="for">
   <div class="wrap narrow">
     <div class="head-block rv">
+      <p class="eyebrow-line">どんな人のための場？</p>
       <h2 class="display-h">保護者も、支援者も。<br>大切にするのは同じこと。</h2>
     </div>
 
@@ -1015,16 +1032,16 @@
       <div class="card bubble l rv">
         <span class="who">保護者の方へ</span>
         <h3>子どもへの関わりに悩む保護者の方へ</h3>
-        <p>「他の子と同じようにできない」「家でどう関わればいい？」——その困りごとを保護者だけの責任にせず、子どもを理解する視点と、無理のない関わり方を一緒に考えます。</p>
+        <p>「他の子と同じようにできない」「家でどう接したらいい？」。その困りごとを保護者だけの責任にせず、子どもを理解する視点と、無理のない関わり方を一緒に考えます。</p>
       </div>
       <div class="card bubble r rv">
         <span class="who">福祉・教育の支援者へ</span>
-        <h3>支援の質を高めたい福祉・教育現場の方へ</h3>
-        <p>「本人支援」「合理的配慮」という言葉だけで終わらせない。行動の背景を観察し、どう関わるか、どう検証するか。支援を考え直す視点を磨きます。</p>
+        <h3>支援の質を高めたい福祉・教育関係者へ</h3>
+        <p>「本人主体」「合理的配慮」という言葉だけで終わらせない。現場で何を観察し、どんな根拠で判断し、どう検証するのか。支援を考え直す視点を磨きます。</p>
       </div>
     </div>
 
-    <p class="bubbles-close rv">立場は違っても、<br><span class="nw">目の前の子どもに合わせて</span><span class="nw">考えられる大人を</span><span class="nw">増やすための場所です。</span></p>
+    <p class="bubbles-close rv"><span class="nw">一つの正解を教わる場ではなく、</span><br><span class="nw">目の前の子どもに合わせて</span><span class="nw">考えられる大人を</span><span class="nw">増やすための場所です。</span></p>
   </div>
 </section>
 
@@ -1049,11 +1066,12 @@
     <div class="card prof-card rv">
       <p class="prof-name"><b>宮本まこと</b>支援力向上委員会 主宰</p>
       <h3 class="display-h">「本人が嫌がる」で、<br><span class="t-orange">終わらせない。</span></h3>
-      <p>もちろん、本人の意思や気持ちは大事です。無理に何かをさせればいい、という話ではありません。</p>
+      <p>もちろん、本人の意思や気持ちは大事です。無理に何かをさせればいい、という話でもありません。</p>
       <p>でも、嫌がる理由を考えずに終わらせてしまったら、本人にとって必要な経験や選択肢まで失われるかもしれない。</p>
       <p>だからこそ、目の前の一人を見て、考えて、必要なら自分たちの関わり方を変えていきたい。</p>
       <blockquote>配慮も、挑戦も。<br>本人のこれからの生活のために。</blockquote>
     </div>
+    <a class="btn prof-cta rv" href="#join">参加方法を見る <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
   </div>
 </section>
 
@@ -1062,10 +1080,10 @@
   <div class="wrap narrow rv">
     <h2 class="outline-title">委員会の概要</h2>
     <dl class="outline">
-      <div><dt>名称</dt><dd>宮本まことの支援力向上委員会</dd></div>
+      <div><dt>名称</dt><dd>みやもとまことの支援力向上委員会</dd></div>
       <div><dt>主宰</dt><dd>宮本まこと</dd></div>
       <div><dt>対象</dt><dd>子どもと関わる保護者・福祉／教育現場の支援者</dd></div>
-      <div><dt>やること</dt><dd>テーマ別の動画／リアルタイム勉強会／限定ライブ・音声配信<small>ライブ・音声配信は参加者限定</small></dd></div>
+      <div><dt>やること</dt><dd>テーマ別の動画／リアルタイム相談会／限定ライブ・音声配信<small>相談会は現在の計画で月1回・相談者は抽選で5名</small></dd></div>
       <div><dt>形式</dt><dd>オンライン</dd></div>
       <div><dt>参加方法</dt><dd>MOSHの参加案内ページから<small>料金・開催日程・申込方法は参加案内に記載しています</small></dd></div>
     </dl>
@@ -1076,6 +1094,7 @@
 <section class="bg-cream" id="faq">
   <div class="wrap narrow">
     <div class="head-block rv">
+      <p class="eyebrow-line">よくある質問</p><br>
       <h2 class="label-h">参加する前に<br>知っておきたいこと</h2>
     </div>
     <div class="faq rv">
@@ -1088,8 +1107,8 @@
         <div class="a"><strong>大丈夫です。</strong>大切にしているのは知識の量より「なぜだろう？」と考える姿勢です。基本の考え方はテーマ別の動画で整理できます。</div>
       </details>
       <details>
-        <summary>勉強会やライブに参加できない日があっても大丈夫ですか？</summary>
-        <div class="a">動画は自分のペースで学べます。勉強会・ライブの開催日時や見逃した場合の扱いは、MOSHの参加案内でご確認ください。</div>
+        <summary>相談会では必ず相談できますか？</summary>
+        <div class="a">現在の計画では、相談者は毎回<strong style="display:inline;font-size:inherit">抽選で5名</strong>です。必ず相談できるとは限りません。詳しくはMOSHの参加案内でご確認ください。</div>
       </details>
       <details>
         <summary>料金や申込方法はどこで確認できますか？</summary>
@@ -1103,7 +1122,7 @@
 <section class="bg-dots">
   <div class="wrap">
     <h2 class="gear-title rv">一緒に考えると、<br><span class="t-orange">見え方が増えていく。</span></h2>
-    <p class="center rv" style="margin-top:12px;font-weight:900;font-size:14px">勉強会はコメント歓迎。試しに押してみよう！</p>
+    <p class="center rv" style="margin-top:12px;font-weight:900;font-size:14px">ひとりの「？」も、一緒に考えれば視点が増える。押してみよう！</p>
 
     <div class="gear-face rv" aria-hidden="true">
       <span class="pop" id="gear-pop">なぜだろう？</span>
@@ -1124,30 +1143,30 @@
       <button type="button" data-say="それ聞きたい">それ聞きたい</button>
     </div>
 
-    <p class="gear-done rv"><b><span class="nw">ひとりの「？」が、</span><span class="nw">みんなの視点に。</span></b><span>勉強会でも、気軽にコメントしてください。</span></p>
+    <p class="gear-done rv"><b><span class="nw">ひとりの「？」が、</span><span class="nw">みんなの視点に。</span></b><span>相談会は、一緒に考える機会です。</span></p>
   </div>
 </section>
 
 <!-- ============ FINAL CTA ============ -->
 <section class="final bg-pattern" id="join">
   <div class="wrap narrow center">
-    <p class="final-logo rv"><small>宮本まことの</small><span>支援力<em>向上</em>委員会</span></p>
+    <p class="final-logo rv"><small>みやもとまことの</small><span>支援力<em>向上</em>委員会</span></p>
     <p class="pre rv">ここまで読んで、<br>少しでも引っかかったなら。</p>
     <h2 class="huge rv"><span class="nw">目の前の子どもを、</span><br><span class="nw">自分の頭で見て、</span><br>考える。</h2>
-    <p class="body rv">困ったときに、誰かの答えを待つだけじゃなくて、<br class="pc">自分で考えて、試して、修正できるように。<br class="pc">そんな大人を、一人でも増やしたいと思っています。</p>
+    <p class="body rv">関わり方に迷ったとき、誰かの正解を待つだけじゃなくて、<br class="pc">自分で考えて、試して、修正できるように。<br class="pc">そんな大人を、一人でも増やしたいと思っています。</p>
     <!-- TODO: MOSHの参加案内URLに差し替え -->
     <a class="btn js-cta" href="#" id="final-cta">
       MOSHで参加案内を見る
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
     </a>
-    <p class="btn-note">最新の開催日程・申込方法・料金はMOSHの参加案内でご確認ください。</p>
+    <p class="btn-note">最新の提供内容・開催方法・料金は正式な募集案内を優先します。</p>
   </div>
 </section>
 
 </main>
 
 <footer>
-  <p class="f-logo"><small>宮本まことの</small>支援力向上委員会</p>
+  <p class="f-logo"><small>みやもとまことの</small>支援力向上委員会</p>
   <nav>
     <a href="#">プライバシーポリシー</a>
     <a href="#">特定商取引法に基づく表記</a>
@@ -1157,7 +1176,7 @@
 </footer>
 
 <div class="sticky-cta" id="sticky-cta" aria-hidden="true">
-  <a class="btn" href="#join" tabindex="-1">参加案内を見る</a>
+  <a class="btn" href="#join" tabindex="-1">参加方法を見る</a>
 </div>
 
 <script>
