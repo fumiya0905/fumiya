@@ -307,6 +307,48 @@
     box-shadow: 4px 4px 0 var(--sky);
   }
 
+
+  /* ---------- HERO entrance animation (runs once on page load) ---------- */
+  .hero .tag-sticker   { animation: drop-in .6s cubic-bezier(.2,1.4,.4,1) .05s both; }
+  .hero .logo-img      { animation: pop-in .7s cubic-bezier(.2,1.5,.4,1) .2s both; }
+  .hero .stamp         { animation: stamp-in .7s cubic-bezier(.2,1.4,.4,1) .45s both; }
+  .hero h1 .l1 .q      { animation: box-in .55s cubic-bezier(.2,1.5,.4,1) .6s both; }
+  .hero h1 .l1 .t      { animation: fade-up .45s ease .85s both; }
+  .hero h1 .l2 .q      { animation: box-in .55s cubic-bezier(.2,1.5,.4,1) 1s both; }
+  .hero h1 .l2 .t      { animation: fade-up .45s ease 1.25s both; }
+  .hero h1 .l3         { animation: slam-in .5s cubic-bezier(.2,1.6,.4,1) 1.45s both; }
+  .hero .hero-sub      { animation: fade-up .6s ease 1.8s both; }
+  .hero .hero-sub .marker-y {
+    background: linear-gradient(var(--yellow), var(--yellow)) left 88% / 0 38% no-repeat;
+    animation: marker-draw .7s ease 2.4s both;
+  }
+  .hero .pills a       { animation: fade-up .45s ease both; }
+  .hero .pills a:nth-child(1) { animation-delay: 2s; }
+  .hero .pills a:nth-child(2) { animation-delay: 2.08s; }
+  .hero .pills a:nth-child(3) { animation-delay: 2.16s; }
+  .hero .here          { animation: fade-in .4s ease 2.3s both; }
+  .hero .hero-copy > .btn { animation: btn-in .6s cubic-bezier(.2,1.5,.4,1) 2.35s both; }
+  .hero .btn-sub, .hero .cta-sub, .hero .hero-features { animation: fade-up .5s ease 2.5s both; }
+  .hero .frame         { animation: frame-in .8s cubic-bezier(.2,1.3,.4,1) .5s both; }
+  .hero .frame-caption { animation: drop-in .6s cubic-bezier(.2,1.4,.4,1) 1.2s both; }
+
+  @keyframes drop-in  { from { opacity: 0; transform: translateY(-40px) rotate(-14deg); } to { opacity: 1; transform: rotate(-4deg); } }
+  @keyframes pop-in   { from { opacity: 0; transform: scale(.5) rotate(-6deg); } to { opacity: 1; transform: none; } }
+  @keyframes stamp-in { from { opacity: 0; transform: scale(2.4) rotate(-160deg); } to { opacity: 1; transform: rotate(10deg); } }
+  @keyframes box-in   { from { opacity: 0; transform: scale(1.6) rotate(-4deg); } to { opacity: 1; transform: none; } }
+  @keyframes slam-in  { from { opacity: 0; transform: scale(2.2); } to { opacity: 1; transform: none; } }
+  @keyframes fade-up  { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+  @keyframes fade-in  { from { opacity: 0; } to { opacity: 1; } }
+  @keyframes btn-in   { from { opacity: 0; transform: translateY(24px) scale(.9); } to { opacity: 1; transform: none; } }
+  @keyframes frame-in { from { opacity: 0; transform: translateX(60px) rotate(12deg); } to { opacity: 1; transform: rotate(3deg); } }
+  @keyframes marker-draw { to { background-size: 100% 38%; } }
+  .hero h1 .t { display: inline-block; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero *, .hero *::before { animation: none !important; }
+    .hero .hero-sub .marker-y { background-size: 100% 38%; }
+  }
+
   /* ---------- MARQUEE ---------- */
   .marquee {
     background: var(--yellow);
@@ -798,8 +840,8 @@
       <h2 class="logo-img"><img src="images/logo.png" alt="みやもとまことの支援力向上委員会" width="1000" height="501" /></h2>
 
       <h1>
-        <span class="nw"><span class="q">「どうすればいい？」</span>の前に、</span><br>
-        <span class="nw"><span class="q">「なぜだろう？」</span>から</span><br>考える。
+        <span class="nw l1"><span class="q">「どうすればいい？」</span><span class="t">の前に、</span></span><br>
+        <span class="nw l2"><span class="q">「なぜだろう？」</span><span class="t">から</span></span><br><span class="nw l3">考える。</span>
       </h1>
 
       <p class="hero-sub">
@@ -1154,8 +1196,7 @@
     <p class="pre rv">ここまで読んで、<br>少しでも引っかかったなら。</p>
     <h2 class="huge rv"><span class="nw">目の前の子どもを、</span><br><span class="nw">自分の頭で見て、</span><br>考える。</h2>
     <p class="body rv">関わり方に迷ったとき、誰かの正解を待つだけじゃなくて、<br class="pc">自分で考えて、試して、修正できるように。<br class="pc">そんな大人を、一人でも増やしたいと思っています。</p>
-    <!-- TODO: MOSHの参加案内URLに差し替え -->
-    <a class="btn js-cta" href="#" id="final-cta">
+    <a class="btn js-cta" href="https://mosh.jp/services/d871694d3c004a388887af30244cff1e?openExternalBrowser=1" id="final-cta" target="_blank" rel="noopener">
       MOSHで参加案内を見る
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
     </a>
