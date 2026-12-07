@@ -840,6 +840,23 @@
     .sticky-cta { transition: none; }
   }
 
+  /* phones: keep the label and the parents' stamp small and on one row (deliberately below the 15.5px floor — the client asked for these two to be low-key) */
+  @media (max-width: 899px) {
+    .hero-badges { flex-wrap: nowrap; gap: 0 10px; margin-top: 10px; }
+    .hero-badges .tag-sticker { white-space: nowrap; font-size: 12.5px; padding: 1px 10px; border-width: 2px; box-shadow: 2px 2px 0 var(--ink); }
+    .hero-badges .stamp {
+      margin-left: 0;
+      width: 84px;
+      height: 84px;
+      border-width: 2px;
+      outline-offset: -7px;
+      font-size: 11px;
+      letter-spacing: 0;
+      line-height: 1.25;
+    }
+    .hero-badges .stamp b { font-size: 15px; }
+  }
+
   /* ---------- desktop ---------- */
   @media (min-width: 900px) {
     body { font-size: 16px; }
