@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>みやもとまことの支援力向上委員会｜「なぜだろう？」から考える</title>
-<meta name="description" content="子どもの行動を、障害名や性格だけで決めつけない。保護者と支援者が、自分の頭で考え続ける力を育てるオンラインの学びの場です。" />
+<meta name="description" content="子どもの行動を、障害名や性格だけで決めつけない。支援者が、自分の頭で考え続ける力を育てるオンラインの学びの場です。" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@500;700;900&family=Barlow+Condensed:ital,wght@1,800&display=swap" rel="stylesheet" />
@@ -37,7 +37,7 @@
     background: var(--paper);
     color: var(--ink);
     line-height: 1.9;
-    font-size: 15px;
+    font-size: 15.5px;
     letter-spacing: .04em;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
@@ -87,7 +87,7 @@
   }
   .bg-pattern .label-h { box-shadow: 6px 6px 0 var(--yellow); }
   .head-block { text-align: center; margin-bottom: 36px; }
-  .head-block .lead { margin-top: 22px; font-weight: 700; font-size: 15px; }
+  .head-block .lead { margin-top: 22px; font-weight: 700; font-size: 15.5px; }
   .display-h {
     font-family: var(--display);
     font-weight: 400;
@@ -136,7 +136,7 @@
   .btn:hover { transform: translateY(3px); box-shadow: 0 3px 0 var(--ink); }
   .btn:active { transform: translateY(6px); box-shadow: 0 0 0 var(--ink); }
   .btn svg { width: 18px; height: 18px; flex: none; }
-  .btn-note { margin-top: 12px; font-size: 14px; font-weight: 700; }
+  .btn-note { margin-top: 12px; font-size: 15.5px; font-weight: 700; }
 
   /* image placeholder: shows the label until the real image file exists */
   .ph {
@@ -149,20 +149,20 @@
     place-items: center;
     text-align: center;
     font-weight: 900;
-    font-size: 15px;
+    font-size: 15.5px;
     overflow: hidden;
   }
   .ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .ph-label { padding: 8px 12px; border: 2px dashed rgba(255,255,255,.8); border-radius: 8px; line-height: 1.5; }
 
-  .eyebrow-line { display: inline-flex; align-items: center; gap: 10px; font-weight: 900; font-size: 15px; letter-spacing: .08em; margin-bottom: 12px; }
+  .eyebrow-line { display: inline-flex; align-items: center; gap: 10px; font-weight: 900; font-size: 15.5px; letter-spacing: .08em; margin-bottom: 12px; }
   .eyebrow-line::before { content: ''; width: 24px; height: 5px; border-radius: 3px; background: currentColor; }
   .bg-pattern .eyebrow-line { color: #fff; }
   .bg-dots .eyebrow-line, .bg-cream .eyebrow-line { color: var(--orange-deep); }
-  .btn-sub { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; font-weight: 900; font-size: 15px; border-bottom: 2px solid currentColor; padding-bottom: 2px; }
+  .btn-sub { display: inline-flex; align-items: center; gap: 8px; margin-top: 16px; font-weight: 900; font-size: 15.5px; border-bottom: 2px solid currentColor; padding-bottom: 2px; }
   .pills { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px; }
-  .pills a { background: #fff; color: var(--ink); border: var(--line); border-radius: 999px; padding: 3px 14px; font-weight: 900; font-size: 15px; box-shadow: 0 3px 0 var(--ink); }
-  .cta-sub { margin-top: 14px; font-size: 14px; font-weight: 700; }
+  .pills a { background: #fff; color: var(--ink); border: var(--line); border-radius: 999px; padding: 3px 14px; font-weight: 900; font-size: 15.5px; box-shadow: 0 3px 0 var(--ink); }
+  .cta-sub { margin-top: 14px; font-size: 15.5px; font-weight: 700; }
   .prof-cta { margin: 28px auto 0; }
 
   /* ---------- HERO ---------- */
@@ -176,16 +176,15 @@
     border: var(--line);
     padding: 2px 12px;
     font-weight: 900;
-    font-size: 15px;
+    font-size: 15.5px;
     transform: rotate(-4deg);
     box-shadow: 3px 3px 0 var(--ink);
   }
   .stamp {
-    position: absolute;
-    top: -8px;
-    right: 0;
-    width: 106px;
-    height: 106px;
+    position: relative;
+    flex: none;
+    width: 124px;
+    height: 124px;
     border-radius: 50%;
     z-index: 2;
     background: var(--yellow);
@@ -197,17 +196,22 @@
     place-items: center;
     text-align: center;
     font-weight: 900;
-    font-size: 14px;
+    font-size: 15.5px;
     line-height: 1.3;
     transform: rotate(10deg);
   }
   .stamp b { display: block; font-family: var(--display); font-weight: 400; font-size: 19px; line-height: 1.2; }
-  .stamp i { display: block; font-style: normal; font-size: 13px; line-height: 1; }
   .stamp:hover { background: #fff; }
-  .logo-img { margin-top: 14px; width: min(300px, 78%); }
+  .hero-top { text-align: center; }
+  .logo-img { width: min(340px, 88%); margin: 0 auto; }
+  .hero-badges { margin-top: 14px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px 0; }
+  .hero-badges .tag-sticker { position: relative; z-index: 1; }
+  .hero-badges .stamp { margin-left: -12px; }
+  .hero-top + .hero-grid { margin-top: 26px; }
+  .hero h1 { margin-top: 0 !important; }
   .logo-img img { width: 100%; height: auto; filter: drop-shadow(3px 3px 0 rgba(27,31,36,.35)); }
   .logo-lockup { margin-top: 18px; line-height: 1.2; }
-  .logo-lockup small { display: block; font-weight: 900; font-size: 15px; letter-spacing: .12em; }
+  .logo-lockup small { display: block; font-weight: 900; font-size: 15.5px; letter-spacing: .12em; }
   .logo-lockup span {
     display: inline-block;
     font-family: var(--display);
@@ -244,8 +248,8 @@
     box-shadow: 4px 4px 0 var(--ink);
     margin: .12em 0;
   }
-  .hero-sub { margin-top: 20px; font-weight: 700; font-size: 15px; line-height: 2; }
-  .meta-list { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px 16px; font-weight: 900; font-size: 15px; }
+  .hero-sub { margin-top: 20px; font-weight: 700; font-size: 15.5px; line-height: 2; }
+  .meta-list { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 8px 16px; font-weight: 900; font-size: 15.5px; }
   .meta-list li { list-style: none; display: flex; align-items: center; gap: 8px; }
   .meta-list i {
     font-style: normal;
@@ -253,7 +257,7 @@
     color: var(--ink);
     border: 2px solid var(--ink);
     padding: 0 6px;
-    font-size: 13px;
+    font-size: 15.5px;
     line-height: 1.6;
   }
   .here {
@@ -261,7 +265,7 @@
     text-align: right;
     max-width: 380px;
     font-weight: 900;
-    font-size: 15px;
+    font-size: 15.5px;
     transform: rotate(-4deg);
   }
   .hero-features {
@@ -277,7 +281,7 @@
     text-align: center;
     padding: 12px 4px;
     font-weight: 900;
-    font-size: 14px;
+    font-size: 15.5px;
     line-height: 1.5;
   }
   .hero-features li + li { border-left: 2px solid #fff; }
@@ -304,7 +308,7 @@
     border-radius: 10px;
     padding: 8px 14px;
     font-weight: 900;
-    font-size: 15px;
+    font-size: 15.5px;
     line-height: 1.5;
     transform: rotate(-4deg);
     box-shadow: 4px 4px 0 var(--sky);
@@ -382,9 +386,9 @@
     color: var(--orange);
     line-height: 1;
   }
-  .quote-card .eyebrow { font-size: 14px; font-weight: 900; color: #138fc9; letter-spacing: .1em; }
+  .quote-card .eyebrow { font-size: 15.5px; font-weight: 900; color: #138fc9; letter-spacing: .1em; }
   .quote-card p.big { margin-top: 6px; font-weight: 900; font-size: clamp(21px, 5.6vw, 28px); line-height: 1.65; }
-  .quote-card .src { margin-top: 12px; font-size: 14px; font-weight: 700; color: var(--muted); }
+  .quote-card .src { margin-top: 12px; font-size: 15.5px; font-weight: 700; color: var(--muted); }
   .hang { display: flex; flex-direction: column; align-items: center; }
   .hang .string { width: 2px; height: 30px; background: var(--ink); }
   .sign {
@@ -410,7 +414,7 @@
     border-radius: 50%;
     background: var(--ink);
   }
-  .sign small { display: block; font-family: 'Zen Kaku Gothic New', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: .1em; }
+  .sign small { display: block; font-family: 'Zen Kaku Gothic New', sans-serif; font-weight: 700; font-size: 15.5px; letter-spacing: .1em; }
   .sign-1 { transform: rotate(-3deg); }
   .sign-2 {
     background: var(--orange);
@@ -429,7 +433,7 @@
     gap: 12px;
     align-items: flex-start;
     padding: 16px 18px;
-    font-size: 15px;
+    font-size: 15.5px;
     line-height: 1.7;
     box-shadow: 4px 4px 0 var(--ink);
   }
@@ -445,7 +449,7 @@
   .checks-close span { background: var(--ink); color: var(--yellow); padding: 2px 8px; }
 
   /* ---------- PHILOSOPHY ---------- */
-  .philo-body { margin-top: 22px; font-size: 15px; text-align: left; }
+  .philo-body { margin-top: 22px; font-size: 15.5px; text-align: left; }
   .cycle { margin-top: 36px; padding: 22px 10px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; }
   .cycle li { list-style: none; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; }
   .num {
@@ -465,7 +469,7 @@
     box-shadow: 3px 3px 0 var(--ink);
   }
   .cycle li > div b { display: block; font-weight: 900; font-size: 16px; line-height: 1.5; }
-  .cycle li > div span { display: block; font-size: 15px; line-height: 1.6; color: var(--muted); font-weight: 700; }
+  .cycle li > div span { display: block; font-size: 15.5px; line-height: 1.6; color: var(--muted); font-weight: 700; }
 
   /* ---------- CONTENTS ---------- */
   .wordmark {
@@ -487,23 +491,23 @@
   .item-head .n { font-family: var(--num); font-style: italic; font-weight: 800; font-size: 46px; line-height: 1; color: var(--orange); }
   .item-head h3 { font-family: var(--display); font-weight: 400; font-size: clamp(22px, 5.6vw, 28px); line-height: 1.4; }
   .item-text p { margin-top: 12px; font-weight: 700; }
-  .note-box { margin-top: 14px; display: inline-block; background: #fff; border: 2px solid var(--ink); border-radius: 8px; padding: 6px 12px; font-size: 15px; font-weight: 700; line-height: 1.6; }
-  .item-text .accent { color: var(--orange-deep); font-weight: 900; font-size: 15px; }
+  .note-box { margin-top: 14px; display: inline-block; background: #fff; border: 2px solid var(--ink); border-radius: 8px; padding: 6px 12px; font-size: 15.5px; font-weight: 700; line-height: 1.6; }
+  .item-text .accent { color: var(--orange-deep); font-weight: 900; font-size: 15.5px; }
   .badges { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
   .badges span {
     background: var(--ink);
     color: #fff;
     border-radius: 6px;
     padding: 2px 10px;
-    font-size: 14px;
+    font-size: 15.5px;
     font-weight: 900;
     box-shadow: 2px 2px 0 var(--orange);
   }
   .topic-table { width: 100%; border-collapse: collapse; background: #fff; border: var(--line); }
-  .topic-table th, .topic-table td { border: 2px solid var(--ink); padding: 10px 12px; text-align: left; font-size: 15px; line-height: 1.55; }
+  .topic-table th, .topic-table td { border: 2px solid var(--ink); padding: 10px 12px; text-align: left; font-size: 15.5px; line-height: 1.55; }
   .topic-table th { width: 64px; background: var(--orange-soft); font-weight: 900; white-space: nowrap; }
   .topic-table td { font-weight: 700; }
-  .table-note { margin-top: 8px; font-size: 14px; color: var(--muted); font-weight: 700; }
+  .table-note { margin-top: 8px; font-size: 15.5px; color: var(--muted); font-weight: 700; }
 
   .mock {
     position: relative;
@@ -518,7 +522,7 @@
     margin: 0 auto;
     width: 100%;
   }
-  .mock-live { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 900; background: rgba(255,255,255,.12); border-radius: 999px; padding: 2px 10px; }
+  .mock-live { display: inline-flex; align-items: center; gap: 6px; font-size: 15.5px; font-weight: 900; background: rgba(255,255,255,.12); border-radius: 999px; padding: 2px 10px; }
   .mock-live::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #ff4d4d; }
   .mock-title { margin-top: 14px; font-weight: 900; font-size: 17px; line-height: 1.5; }
   .mock-faces { margin-top: 14px; display: flex; gap: 8px; }
@@ -529,7 +533,7 @@
     color: var(--ink);
     border-radius: 12px 12px 12px 2px;
     padding: 8px 12px;
-    font-size: 15px;
+    font-size: 15.5px;
     font-weight: 700;
     line-height: 1.55;
     width: fit-content;
@@ -551,21 +555,21 @@
   .audio-row { display: flex; align-items: center; gap: 12px; }
   .audio-play { flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--orange); border: var(--line); display: grid; place-items: center; }
   .audio-play svg { width: 16px; height: 16px; fill: #fff; margin-left: 3px; }
-  .audio b { display: block; font-size: 15px; line-height: 1.5; font-weight: 900; }
-  .audio small { font-size: 14px; color: var(--muted); font-weight: 700; }
+  .audio b { display: block; font-size: 15.5px; line-height: 1.5; font-weight: 900; }
+  .audio small { font-size: 15.5px; color: var(--muted); font-weight: 700; }
   .wave { margin-top: 14px; display: flex; align-items: center; gap: 3px; height: 34px; }
   .wave i { flex: 1; background: var(--orange); border-radius: 2px; display: block; }
   .wave i:nth-child(n+14) { background: #e5e0d8; }
 
   .tags-box { margin-top: 56px; padding: 22px 18px; text-align: center; }
-  .tags-box h4 { font-weight: 900; font-size: 15px; }
+  .tags-box h4 { font-weight: 900; font-size: 15.5px; }
   .tags { margin-top: 12px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
   .tags span {
     border: 2px solid var(--ink);
     border-radius: 999px;
     padding: 3px 14px;
     font-weight: 900;
-    font-size: 15px;
+    font-size: 15.5px;
     background: var(--cream);
   }
 
@@ -593,7 +597,7 @@
   .bubble.r::after { right: 28px; transform: rotate(45deg) skew(8deg, 8deg); }
   .bubble .who {
     display: inline-block;
-    font-size: 14px;
+    font-size: 15.5px;
     font-weight: 900;
     padding: 0 10px;
     border-radius: 999px;
@@ -602,7 +606,7 @@
   }
   .bubble.r .who { background: #138fc9; }
   .bubble h3 { margin-top: 8px; font-weight: 900; font-size: 19px; line-height: 1.5; }
-  .bubble p { margin-top: 8px; font-size: 15px; line-height: 1.9; }
+  .bubble p { margin-top: 8px; font-size: 15.5px; line-height: 1.9; }
   .bubbles-close { margin-top: 40px; text-align: center; font-weight: 900; font-size: 16px; line-height: 1.9; }
 
   /* ---------- PROFILE ---------- */
@@ -624,7 +628,7 @@
     place-items: center;
     text-align: center;
     font-family: var(--display);
-    font-size: 15px;
+    font-size: 15.5px;
     line-height: 1.35;
     transform: rotate(-8deg);
   }
@@ -636,11 +640,11 @@
     border-radius: 18px 18px 0 0;
   }
   .prof-card { padding: 30px 22px 28px; border-radius: var(--radius); }
-  .prof-name { font-weight: 900; font-size: 15px; }
+  .prof-name { font-weight: 900; font-size: 15.5px; }
   .prof-name b { font-size: 22px; margin-right: 8px; }
   .prof-card .display-h { margin-top: 12px; font-size: clamp(25px, 7vw, 40px); line-height: 1.35; }
   .prof-card .display-h .t-orange { color: var(--orange); }
-  .prof-card p { margin-top: 16px; font-size: 15px; }
+  .prof-card p { margin-top: 16px; font-size: 15.5px; }
   .prof-card blockquote {
     margin-top: 22px;
     border-left: 5px solid var(--sky);
@@ -655,9 +659,9 @@
   .outline-title::before { content: ''; position: absolute; top: 0; left: 50%; width: 32px; height: 3px; margin-left: -16px; background: var(--ink); }
   .outline { margin-top: 24px; border-top: 3px solid var(--ink); }
   .outline div { display: grid; grid-template-columns: 84px 1fr; gap: 12px; padding: 14px 4px; border-bottom: 1px solid rgba(27,31,36,.35); }
-  .outline dt { font-weight: 900; font-size: 15px; }
-  .outline dd { font-weight: 700; font-size: 15px; line-height: 1.7; }
-  .outline dd small { display: block; font-size: 14px; color: var(--muted); }
+  .outline dt { font-weight: 900; font-size: 15.5px; }
+  .outline dd { font-weight: 700; font-size: 15.5px; line-height: 1.7; }
+  .outline dd small { display: block; font-size: 15.5px; color: var(--muted); }
 
   /* ---------- FAQ ---------- */
   .faq { border-top: 1px solid rgba(27,31,36,.3); }
@@ -671,7 +675,7 @@
     gap: 14px;
     padding: 18px 2px;
     font-weight: 900;
-    font-size: 15px;
+    font-size: 15.5px;
     line-height: 1.6;
   }
   .faq summary::-webkit-details-marker { display: none; }
@@ -685,8 +689,8 @@
       linear-gradient(var(--ink), var(--ink)) center / 2px 14px no-repeat;
   }
   .faq details[open] summary::after { background: linear-gradient(var(--ink), var(--ink)) center / 14px 2px no-repeat; }
-  .faq .a { padding: 0 2px 20px; font-size: 15px; line-height: 1.95; }
-  .faq .a strong { display: block; font-size: 15px; margin-bottom: 4px; }
+  .faq .a { padding: 0 2px 20px; font-size: 15.5px; line-height: 1.95; }
+  .faq .a strong { display: block; font-size: 15.5px; margin-bottom: 4px; }
 
   /* ---------- GEAR (comment rehearsal) ---------- */
   .gear-title { font-family: var(--display); font-weight: 400; font-size: clamp(28px, 8vw, 46px); line-height: 1.3; text-align: center; }
@@ -726,16 +730,16 @@
     font-size: 16px;
     white-space: nowrap;
   }
-  .meter { margin: 30px auto 0; max-width: 560px; display: flex; align-items: center; gap: 12px; font-weight: 900; font-size: 15px; }
+  .meter { margin: 30px auto 0; max-width: 560px; display: flex; align-items: center; gap: 12px; font-weight: 900; font-size: 15.5px; }
   .meter-bar { flex: 1; height: 16px; border: var(--line); border-radius: 999px; background: #fff; overflow: hidden; }
   .meter-fill { height: 100%; width: 20%; background: var(--orange); transition: width .35s ease; }
   .meter-lv { font-family: var(--num); font-style: italic; font-weight: 800; font-size: 34px; line-height: 1; color: var(--orange); min-width: 54px; }
-  .meter-lv small { font-family: 'Zen Kaku Gothic New', sans-serif; font-style: normal; font-size: 14px; color: var(--ink); }
+  .meter-lv small { font-family: 'Zen Kaku Gothic New', sans-serif; font-style: normal; font-size: 15.5px; color: var(--ink); }
   .reacts { margin-top: 20px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
   .reacts button {
     font: inherit;
     font-weight: 900;
-    font-size: 15px;
+    font-size: 15.5px;
     color: var(--ink);
     background: #fff;
     border: var(--line);
@@ -748,7 +752,7 @@
   .reacts button:active { transform: translateY(4px); box-shadow: 0 0 0 var(--ink); }
   .gear-done { margin-top: 22px; text-align: center; }
   .gear-done b { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(22px, 6vw, 30px); color: var(--orange); line-height: 1.4; }
-  .gear-done span { font-weight: 900; font-size: 15px; }
+  .gear-done span { font-weight: 900; font-size: 15.5px; }
 
   /* ---------- FINAL CTA ---------- */
   .final { overflow: hidden; padding: 84px 0 80px; }
@@ -763,7 +767,7 @@
     line-height: 1.2;
   }
   .final-logo img { width: min(300px, 70vw); height: auto; }
-  .final-logo small { display: block; font-weight: 900; font-size: 15px; letter-spacing: .12em; }
+  .final-logo small { display: block; font-weight: 900; font-size: 15.5px; letter-spacing: .12em; }
   .final-logo span { font-family: var(--display); font-size: clamp(26px, 7vw, 36px); }
   .final-logo em { font-style: normal; color: var(--orange); }
   .final .pre { margin-top: 30px; font-weight: 900; font-size: 17px; line-height: 1.7; }
@@ -776,13 +780,13 @@
     letter-spacing: .01em;
     text-shadow: 4px 4px 0 var(--ink);
   }
-  .final p.body { margin-top: 20px; font-weight: 700; font-size: 15px; line-height: 2; }
+  .final p.body { margin-top: 20px; font-weight: 700; font-size: 15.5px; line-height: 2; }
   .final .btn { margin: 34px auto 0; max-width: 400px; font-size: 18px; }
   .final .btn-note { color: #fff; }
 
-  footer { background: #111418; color: rgba(255,255,255,.7); text-align: center; padding: 30px 16px 120px; font-size: 14px; }
-  footer .f-logo { color: #fff; font-weight: 900; font-size: 15px; line-height: 1.4; }
-  footer .f-logo small { display: block; font-size: 12px; letter-spacing: .14em; }
+  footer { background: #111418; color: rgba(255,255,255,.7); text-align: center; padding: 30px 16px 120px; font-size: 15.5px; }
+  footer .f-logo { color: #fff; font-weight: 900; font-size: 15.5px; line-height: 1.4; }
+  footer .f-logo small { display: block; font-size: 15.5px; letter-spacing: .14em; }
   footer nav { margin: 14px 0; display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 18px; }
 
   /* ---------- STICKY CTA ---------- */
@@ -842,7 +846,10 @@
     section { padding: 100px 0; }
     .hero { padding: 64px 0 84px; }
     .hero-grid { grid-template-columns: 1.05fr .95fr; gap: 56px; }
-    .stamp { width: 114px; height: 114px; right: 20px; }
+    .stamp { width: 132px; height: 132px; }
+    .logo-img { width: 440px; }
+    .hero-badges .stamp { margin-left: 4px; }
+    .hero-top + .hero-grid { margin-top: 36px; }
     .item { grid-template-columns: 1fr 1fr; gap: 40px; }
     .item.rev .item-text { order: 2; }
     .cycle { gap: 10px; padding: 30px 22px; }
@@ -861,13 +868,15 @@
 
 <!-- ============ HERO ============ -->
 <header class="hero bg-pattern" id="top">
+  <div class="wrap hero-top">
+    <h2 class="logo-img"><img src="images/logo.png" alt="みやもとまことの支援力向上委員会" width="1000" height="501" /></h2>
+    <div class="hero-badges">
+      <span class="tag-sticker">子どもに関わるすべての大人へ</span>
+      <a class="stamp" href="#for"><span>保護者の方は<b>こちらへ</b></span></a>
+    </div>
+  </div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <span class="tag-sticker">子どもに関わる、すべての大人へ</span>
-      <a class="stamp" href="#for"><span>保護者の方<b>こちら</b><i aria-hidden="true">↓</i></span></a>
-
-      <h2 class="logo-img"><img src="images/logo.png" alt="みやもとまことの支援力向上委員会" width="1000" height="501" /></h2>
-
       <h1>
         <span class="nw l1"><span class="q">「どうすればいい？」</span><span class="t">の前に、</span></span><br>
         <span class="nw l2"><span class="q">「なぜだろう？」</span><span class="t">から</span></span><br><span class="nw l3">考える。</span>
@@ -875,14 +884,9 @@
 
       <p class="hero-sub">
         子どもの行動を、障害名や性格だけで決めつけない。<br class="pc">背景を見て、考えて、関わり方を試して、また見直す。<br class="pc">
-        この委員会は、保護者と支援者が<strong class="marker-y" style="color:var(--ink)">自分の頭で考え続ける力</strong>を育てるための学びの場です。
+        この委員会は、支援者が<strong class="marker-y" style="color:var(--ink)">自分の頭で考え続ける力</strong>を育てるための学びの場です。
       </p>
 
-      <nav class="pills" aria-label="対象">
-        <a href="#for">保護者の方へ</a>
-        <a href="#for">福祉・教育の支援者へ</a>
-        <a href="#contents">オンラインで学べる</a>
-      </nav>
 
       <p class="here">ここから！ ↓</p>
       <a class="btn" href="#contents">
@@ -1049,7 +1053,7 @@
     <div class="item rev">
       <div class="item-text rv">
         <div class="item-head"><span class="n">02</span><h3>リアルタイム勉強会・相談会</h3></div>
-        <p>日常の困りごとや支援の迷いを取り上げ、背景から一緒に考えます。現在の計画では、<strong class="marker-y"><span class="nw">月1回</span>・<span class="nw">相談者は抽選で5名</span></strong>です。</p>
+        <p>日常の困りごとや支援の迷いを取り上げ、背景から一緒に考えます。<strong class="marker-y"><span class="nw">月1回</span>・<span class="nw">相談者は抽選で5名</span></strong>です。</p>
         <p class="accent">一緒に考える機会をつくる</p>
         <p class="note-box">※ 1回の開催は<strong>勉強会＋相談会（各1時間）</strong>の構成です。</p>
       </div>
@@ -1096,7 +1100,6 @@
 <section class="bg-pattern" id="for">
   <div class="wrap narrow">
     <div class="head-block rv">
-      <p class="eyebrow-line">どんな人のための場？</p>
       <h2 class="display-h">保護者も、支援者も。<br>大切にするのは同じこと。</h2>
     </div>
 
@@ -1149,7 +1152,7 @@
       <div><dt>名称</dt><dd>みやもとまことの支援力向上委員会</dd></div>
       <div><dt>主宰</dt><dd>宮本まこと</dd></div>
       <div><dt>対象</dt><dd>子どもと関わる保護者・福祉／教育現場の支援者</dd></div>
-      <div><dt>やること</dt><dd>テーマ別の動画／リアルタイム勉強会・相談会／限定ライブ・音声配信<small>相談会は現在の計画で月1回・相談者は抽選で5名。1回の開催は勉強会＋相談会（各1時間）</small></dd></div>
+      <div><dt>やること</dt><dd>テーマ別の動画／リアルタイム勉強会・相談会／限定ライブ・音声配信<small>相談会は月1回・相談者は抽選で5名。1回の開催は勉強会＋相談会（各1時間）</small></dd></div>
       <div><dt>形式</dt><dd>オンライン</dd></div>
       <div><dt>料金</dt><dd>3,300円（税込）</dd></div>
       <div><dt>参加方法</dt><dd>MOSHの参加案内ページから<small>料金・開催日程・申込方法は参加案内に記載しています</small></dd></div>
@@ -1168,20 +1171,16 @@
     </div>
     <div class="faq rv">
       <details open>
-        <summary>保護者でも参加できますか？</summary>
-        <div class="a"><strong>はい、参加できます。</strong>保護者・支援者、どちらの立場の方も対象です。家庭での関わりにも持ち帰れる形で扱います。</div>
-      </details>
-      <details open>
-        <summary>支援経験が浅くても大丈夫ですか？</summary>
-        <div class="a"><strong>大丈夫です。</strong>大切にしているのは経験の長さより「なぜだろう？」と考える姿勢です。基本の考え方はテーマ別の動画で整理できます。</div>
+        <summary>支援経験が少なくてもついていけますか？</summary>
+        <div class="a"><strong>ついていけます。</strong>大切にしているのは経験の長さより「なぜだろう？」と考える姿勢です。基本の考え方はテーマ別の動画で整理できます。</div>
       </details>
       <details>
         <summary>相談会では必ず相談できますか？</summary>
         <div class="a">毎回抽選で5名で実施します。相談会で扱いきれなかったものは、限定ライブやコンテンツ動画等で回答していきます。</div>
       </details>
       <details>
-        <summary>料金や申込方法はどこで確認できますか？</summary>
-        <div class="a">MOSHの参加案内ページに、最新の料金・申込方法・開催日程をまとめています。下のボタンからご確認ください。</div>
+        <summary>申込方法はどこで確認できますか？</summary>
+        <div class="a">画面下部の「参加方法を見る」からご確認ください。</div>
       </details>
     </div>
   </div>
@@ -1191,7 +1190,7 @@
 <section class="bg-dots">
   <div class="wrap">
     <h2 class="gear-title rv">一緒に考えると、<br><span class="t-orange">見え方が増えていく。</span></h2>
-    <p class="center rv" style="margin-top:12px;font-weight:900;font-size:14px">ひとりの「？」も、一緒に考えれば視点が増える。押してみよう！</p>
+    <p class="center rv" style="margin-top:12px;font-weight:900;font-size: 15.5px">ひとりの「？」も、一緒に考えれば視点が増える。押してみよう！</p>
 
     <div class="gear-face rv" aria-hidden="true">
       <span class="pop" id="gear-pop">なぜだろう？</span>
@@ -1236,9 +1235,8 @@
 <footer>
   <p class="f-logo"><small>みやもとまことの</small>支援力向上委員会</p>
   <nav>
-    <a href="#">プライバシーポリシー</a>
-    <a href="#">特定商取引法に基づく表記</a>
-    <a href="#">お問い合わせ</a>
+    <a href="https://otto-llc.com/privacy-policy/" target="_blank" rel="noopener">プライバシーポリシー</a>
+    <a href="https://lin.ee/OsbICUv" target="_blank" rel="noopener">お問い合わせ</a>
   </nav>
   <p>&copy; 支援力向上委員会</p>
 </footer>
