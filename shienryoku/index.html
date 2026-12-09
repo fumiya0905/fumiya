@@ -645,6 +645,17 @@
   .prof-card .display-h { margin-top: 12px; font-size: clamp(25px, 7vw, 40px); line-height: 1.35; }
   .prof-card .display-h .t-orange { color: var(--orange); }
   .prof-card p { margin-top: 16px; font-size: 15.5px; }
+  .prof-stats { list-style: none; padding: 0; margin-top: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+  .prof-stats li::before, .prof-stats li::marker { content: none; display: none; }
+  .prof-stats li { background: var(--cream); border: 2px solid var(--ink); border-radius: 12px; box-shadow: 3px 3px 0 var(--ink); padding: 10px 4px 9px; text-align: center; font-weight: 900; font-size: 15.5px; line-height: 1.3; }
+  .prof-stats b { display: block; font-family: var(--num); font-style: italic; font-weight: 800; font-size: clamp(30px, 9vw, 42px); line-height: 1; color: var(--orange); }
+  .prof-stats b small { font-family: var(--body); font-style: normal; font-size: 15.5px; color: var(--ink); margin-left: 2px; }
+  .prof-career { margin-top: 16px; border-top: 2px dashed var(--ink); padding-top: 12px; }
+  .prof-career div { display: flex; gap: 10px; align-items: baseline; }
+  .prof-career div + div { margin-top: 8px; }
+  .prof-career dt { flex: none; background: var(--ink); color: #fff; font-weight: 900; font-size: 15.5px; padding: 0 10px; border-radius: 999px; }
+  .prof-career dd { font-weight: 700; font-size: 15.5px; line-height: 1.7; }
+  .prof-card .prof-career + .display-h { margin-top: 26px; }
   .prof-card blockquote {
     margin-top: 22px;
     border-left: 5px solid var(--sky);
@@ -1152,6 +1163,15 @@
 
     <div class="card prof-card rv">
       <p class="prof-name"><b>宮本まこと</b>支援力向上委員会 主宰</p>
+      <ul class="prof-stats">
+        <li><b>17<small>年</small></b>福祉歴</li>
+        <li><b>10<small>年目</small></b>会社経営</li>
+        <li><b>3<small>事業</small></b>障害福祉</li>
+      </ul>
+      <dl class="prof-career">
+        <div><dt>経歴</dt><dd><span class="nw">サービス提供責任者、</span><span class="nw">管理者を歴任。</span><span class="nw">障害福祉3事業の</span><span class="nw">会社を経営。</span></dd></div>
+        <div><dt>資格</dt><dd><span class="nw">介護福祉士</span>／<span class="nw">相談員</span>／<span class="nw">サービス提供管理者</span>／<span class="nw">行動援護</span></dd></div>
+      </dl>
       <h3 class="display-h">「本人が嫌がる」で、<br><span class="t-orange">終わらせない。</span></h3>
       <p>もちろん、本人の意思や気持ちは大事です。無理に何かをさせればいい、という話でもありません。</p>
       <p>でも、嫌がる理由を考えずに終わらせてしまったら、本人にとって必要な経験や選択肢まで失われるかもしれない。</p>
@@ -1172,7 +1192,7 @@
       <div><dt>対象</dt><dd>子どもと関わる保護者・福祉／教育現場の支援者</dd></div>
       <div><dt>やること</dt><dd>テーマ別の動画／リアルタイム勉強会・相談会／限定ライブ・音声配信<small>相談会は月1回・相談者は抽選で5名。1回の開催は勉強会＋相談会（各1時間）</small></dd></div>
       <div><dt>形式</dt><dd>オンライン</dd></div>
-      <div><dt>料金</dt><dd>3,300円（税込）</dd></div>
+      <div><dt>料金</dt><dd>3,300円（税込）／月</dd></div>
       <div><dt>参加方法</dt><dd>MOSHの参加案内ページから<small>料金・開催日程・申込方法は参加案内に記載しています</small></dd></div>
       <div><dt>退会</dt><dd>MOSHのマイページからいつでも退会できます。<small>常時募集はしていないため、一度退会すると次回の募集まで再参加できません。次回の募集時期は未定です。</small></dd></div>
       <div><dt>ルール</dt><dd>荒らし目的の投稿や誹謗中傷などは、強制退会の対象となります。</dd></div>
