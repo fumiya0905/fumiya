@@ -319,10 +319,9 @@
   .hero .tag-sticker   { animation: drop-in .6s cubic-bezier(.2,1.4,.4,1) .05s both; }
   .hero .logo-img      { animation: pop-in .7s cubic-bezier(.2,1.5,.4,1) .2s both; }
   .hero .stamp         { animation: stamp-in .7s cubic-bezier(.2,1.4,.4,1) .45s both; }
-  .hero h1 .l1 .q      { animation: box-in .55s cubic-bezier(.2,1.5,.4,1) .6s both; }
-  .hero h1 .l1 .t      { animation: fade-up .45s ease .85s both; }
+  .hero h1 .l1         { animation: fade-up .45s ease .6s both; }
+  .hero h1 .l1b        { animation: fade-up .45s ease .8s both; }
   .hero h1 .l2 .q      { animation: box-in .55s cubic-bezier(.2,1.5,.4,1) 1s both; }
-  .hero h1 .l2 .t      { animation: fade-up .45s ease 1.25s both; }
   .hero h1 .l3         { animation: slam-in .5s cubic-bezier(.2,1.6,.4,1) 1.45s both; }
   .hero .hero-sub      { animation: fade-up .6s ease 1.8s both; }
   .hero .hero-sub .marker-y {
@@ -335,7 +334,8 @@
   .hero .pills a:nth-child(3) { animation-delay: 2.16s; }
   .hero .here          { animation: fade-in .4s ease 2.3s both; }
   .hero .hero-copy > .btn { animation: btn-in .6s cubic-bezier(.2,1.5,.4,1) 2.35s both; }
-  .hero .btn-sub, .hero .cta-sub, .hero .hero-features { animation: fade-up .5s ease 2.5s both; }
+  .hero .hero-features { animation: fade-up .5s ease 2.1s both; }
+  .hero .btn-sub, .hero .cta-sub { animation: fade-up .5s ease 2.5s both; }
   .hero .frame         { animation: frame-in .8s cubic-bezier(.2,1.3,.4,1) .5s both; }
   .hero .frame-caption { animation: drop-in .6s cubic-bezier(.2,1.4,.4,1) 1.2s both; }
 
@@ -907,15 +907,22 @@
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <h1>
-        <span class="nw l1"><span class="q">「どうすればいい？」</span><span class="t">の前に、</span></span><br>
-        <span class="nw l2"><span class="q">「なぜだろう？」</span><span class="t">から</span></span><br><span class="nw l3">考える。</span>
+        <span class="nw l1">正解がひとつじゃない</span><span class="nw l1b">現場で、</span><br>
+        <span class="nw l2"><span class="q">根拠をもって関わる</span></span><br><span class="nw l3">自分になる。</span>
       </h1>
 
       <p class="hero-sub">
-        子どもの行動を、障害名や性格だけで決めつけない。<br class="pc">背景を見て、考えて、関わり方を試して、また見直す。<br class="pc">
-        この委員会は、支援者が<strong class="marker-y" style="color:var(--ink)">自分の頭で考え続ける力</strong>を育てるための学びの場です。
+        <span class="nw">昨日はうまくいった</span><span class="nw">声かけが、</span><span class="nw">今日は届かない。</span><br>
+        何が違ったのか。次はどう関わるか。<br>
+        子どもの行動の背景を<strong class="marker-y nw" style="color:var(--ink)">事例から一緒に考える</strong>、<span class="nw">福祉・教育の</span><span class="nw">支援者のための</span><span class="nw">学び場です。</span>
       </p>
 
+
+      <ul class="hero-features">
+        <li><small>MOVIE</small>テーマ別動画</li>
+        <li><small>STUDY/TALK</small>リアルタイム<br>勉強会・相談会</li>
+        <li><small>LIVE</small>限定ライブ<br>音声配信</li>
+      </ul>
 
       <p class="here">ここから！ ↓</p>
       <a class="btn" href="#contents">
@@ -924,12 +931,6 @@
       </a>
       <a class="btn-sub" href="#join">参加について知る <span aria-hidden="true">→</span></a>
       <p class="cta-sub">一つの正解を押しつけない。目の前の子どもに合わせて考える。</p>
-
-      <ul class="hero-features">
-        <li><small>MOVIE</small>テーマ別動画</li>
-        <li><small>STUDY/TALK</small>リアルタイム<br>勉強会・相談会</li>
-        <li><small>LIVE</small>限定ライブ<br>音声配信</li>
-      </ul>
     </div>
 
     <div class="hero-visual">
@@ -1031,9 +1032,9 @@
     <ol class="card cycle rv">
       <li><span class="num">1</span><div><b>観察</b></div></li>
       <li><span class="num">2</span><div><b>仮説</b></div></li>
-      <li><span class="num">3</span><div><b>試行</b></div></li>
-      <li><span class="num">4</span><div><b>確認</b></div></li>
-      <li><span class="num">5</span><div><b>修正</b></div></li>
+      <li><span class="num">3</span><div><b>実践</b></div></li>
+      <li><span class="num">4</span><div><b>検証</b></div></li>
+      <li><span class="num">5</span><div><b>改善</b></div></li>
     </ol>
   </div>
 </section>
@@ -1170,7 +1171,7 @@
       </ul>
       <dl class="prof-career">
         <div><dt>経歴</dt><dd><span class="nw">サービス提供責任者、</span><span class="nw">管理者を歴任。</span><span class="nw">障害福祉3事業の</span><span class="nw">会社を経営。</span></dd></div>
-        <div><dt>資格</dt><dd><span class="nw">介護福祉士</span>／<span class="nw">相談員</span>／<span class="nw">サービス提供管理者</span>／<span class="nw">行動援護</span></dd></div>
+        <div><dt>資格</dt><dd><span class="nw">介護福祉士</span>／<span class="nw">相談員</span>／<span class="nw">サービス管理責任者</span>／<span class="nw">行動援護</span></dd></div>
       </dl>
       <h3 class="display-h">「本人が嫌がる」で、<br><span class="t-orange">終わらせない。</span></h3>
       <p>もちろん、本人の意思や気持ちは大事です。無理に何かをさせればいい、という話でもありません。</p>
